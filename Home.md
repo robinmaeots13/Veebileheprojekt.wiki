@@ -2,7 +2,7 @@
 
 Oleme Robin Mäeots ja Tuuli-Mia Haas.
 
-Meie veebileht tutvustab meie lemmikloomi: stepikilpkonn Kilbertit ja punast kassi Sipsik. Lisaks nende tutvustamisele on võimalik lahendada interaktiivseid mänge. Ülesanded jaotasime nii, et mõlemad tegelesid pealehega ja selle stiliseerimisega. Tuuli-Mia tegeles kohtumiste planeerimisega. Robin tegi githubis repositooriumi ning esitas plaane ja aruandeid. Mõlemad tegelesid oma lemmiklooma kõrvallehe ehitusega. 
+Meie veebileht tutvustab meie lemmikloomi: stepikilpkonn Kilbertit ja punast kassi Sipsik. Lisaks nende tutvustamisele on võimalik lahendada interaktiivseid mänge. Ülesanded jaotasime nii, et mõlemad tegelesid pealehega ja selle stiliseerimisega. Tuuli-Mia tegeles kohtumiste planeerimisega. Robin tegi githubis repositooriumi, esitas plaane ja aruandeid. Mõlemad tegelesid oma lemmiklooma kõrvallehe ehitusega ning stiliseerimisega.
 
 Käitumisnormid:
 1) On kohal rühma kohtumistel
