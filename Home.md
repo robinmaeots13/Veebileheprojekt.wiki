@@ -1,4 +1,4 @@
-**# Veebilehe projekt**
+# Veebilehe projekt
 
 Oleme Robin Mäeots ja Tuuli-Mia Haas.
 
