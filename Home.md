@@ -11,5 +11,3 @@ Käitumisnormid:
 4) Selgitab oma mõtteid arusaadavalt.
 5) Saab oma ülesannetega kokku lepitud ajaks valmis.
 6) On avatud tagasisidele ja parandusettepanekutele.
-
-Jätkuvalt olulised.
